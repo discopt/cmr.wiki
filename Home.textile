@@ -1,1 +1,1 @@
-Welcome to the tu-test wiki!
+This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero.
