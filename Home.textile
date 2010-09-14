@@ -2,8 +2,8 @@ This project is about an implementation of an algorithm that tests a matrix prop
 
 The current version is 1.0. There are different types of releases:
 
-* Default version: Needs boost and builds a binary and a C++ library. "tu-1.0":tu-1.0.tar.gz
-* noboost version: Doesn't need boost but only builds the binary. "tu-noboost-1.0":tu-noboost-1.0.tar.gz
+* Default version: Needs boost and builds a binary and a C++ library. "tu-1.0.tar.gz":tu-1.0
+* noboost version: Doesn't need boost but only builds the binary. "tu-noboost-1.0.tar.gz":tu-noboost-1.0
 
 [tu-1.0]http://github.com/xammy/tu-test/raw/releases/tu-1.0.tar.gz
 [tu-noboost-1.0]http://github.com/xammy/tu-test/raw/releases/tu-1.0.tar.gz
