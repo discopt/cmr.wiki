@@ -1,1 +1,5 @@
 This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero.
+
+The current version is 1.0. There are different types of releases:
+
+* 
