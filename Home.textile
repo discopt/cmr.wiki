@@ -14,3 +14,7 @@ The file format for the matrices looks as in the following example of a 6 x 3 ma
 0 1 0 1 0 1
 0 0 1 0 1 1
 </pre>
+
+There are different ways to call the binary:
+
+* 
