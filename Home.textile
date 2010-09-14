@@ -6,4 +6,4 @@ The current version is 1.0. There are different types of releases:
 * The noboost version doesn't need boost but only builds the binary: "tu-noboost-1.0.tar.gz":tu-noboost-1.0
 
 [tu-1.0]http://github.com/xammy/tu-test/raw/releases/tu-1.0.tar.gz
-[tu-noboost-1.0]http://github.com/xammy/tu-test/raw/releases/tu-1.0.tar.gz
+[tu-noboost-1.0]http://github.com/xammy/tu-test/raw/releases/tu-noboost-1.0.tar.gz
