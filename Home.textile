@@ -2,4 +2,5 @@ This project is about an implementation of an algorithm that tests a matrix prop
 
 The current version is 1.0. There are different types of releases:
 
-* 
+* Default version: Needs boost and builds a binary and a C++ library.
+* noboost version: Doesn't need boost but only builds the binary.
