@@ -8,8 +8,8 @@ The current version is 1.0. There are different types of releases:
 [tu-1.0]http://github.com/xammy/tu-test/raw/releases/tu-1.0.tar.gz
 [tu-noboost-1.0]http://github.com/xammy/tu-test/raw/releases/tu-noboost-1.0.tar.gz
 
-The file format for the matrices looks as in the following example of a 6 x 3 matrix.
-<pre style="line-height: 1em;">6 3
+The file format for the matrices looks as in the following example of a 3 x 6 matrix.
+<pre style="line-height: 1em;">3 6
 1 0 0 1 1 0
 0 1 0 1 0 1
 0 0 1 0 1 1
