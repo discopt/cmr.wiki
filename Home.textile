@@ -1,12 +1,10 @@
-This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero.
+This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero. It also tests for related properties like (strong) unimodularity and (strong) k-modularity which is related to the Dantzig property.
 
-The current version is 1.0. There are different types of releases:
+The current version is 0.9. There are different types of releases:
 
-* The default version which needs boost. It builds a binary and a C++ library: "tu-1.0.tar.gz":tu-1.0
-* The noboost version doesn't need boost but only builds the binary: "tu-noboost-1.0.tar.gz":tu-noboost-1.0
-
-[tu-1.0]http://github.com/xammy/tu-test/raw/releases/tu-1.0.tar.gz
-[tu-noboost-1.0]http://github.com/xammy/tu-test/raw/releases/tu-noboost-1.0.tar.gz
+* The default version which needs boost. It builds a binary and a C++ library: "unimodularity-library-0.9.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-0.9.tar.gz
+* The noboost version doesn't need boost but only builds the binary: "unimodularity-library-noboost-0.9.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-noboost-0.9.tar.gz
+* There is a "Polymake":http://forum.polymake.org/ extension: "unimodularity-library-Polymake-0.9.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-Polymake-0.9.tar.gz
 
 The file format for the matrices looks as in the following example of a 3 x 6 matrix.
 <pre style="line-height: 1em;">3 6
@@ -17,6 +15,6 @@ The file format for the matrices looks as in the following example of a 3 x 6 ma
 
 There are different ways to call the binary:
 
-* The simplest way is `./src/tu FILE_NAME`. It shows some progress and answers the question, whether the given matrix is t.u.
-* If you want certificates for the result, you can add the '-c' parameter. With that, a violating submatrix or a decomposition tree are printed, according to the result.
+* The simplest way is `./src/unimodularity-test FILE_NAME`. It shows some progress and answers the question, whether the given matrix has the properties.
+* If you want certificates for the result, you can add the '-c' parameter. With that, a violating submatrix or a decomposition tree are printed for the total unimodularity test, according to the result.
 * To control the verbosity, you can use '-v' (which is useful for logging the output to a file or viewing in a pager) or '-q' to omit the output completely.
