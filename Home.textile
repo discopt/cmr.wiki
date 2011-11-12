@@ -1,4 +1,5 @@
-This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero. It also tests for related properties like (strong) unimodularity and (strong) k-modularity which is related to the Dantzig property.
+This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero. It also tests for related properties like (strong) unimodularity and (strong) k-modularity which is related to the Dantzig property. For more about the theory of testing, take a look at "the page about the implemented algorithm":"http://www.math.uni-magdeburg.de/~walter/TUtest/".
+
 
 The current version is 0.9. There are different types of releases:
 
