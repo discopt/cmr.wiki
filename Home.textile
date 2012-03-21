@@ -4,7 +4,7 @@ The current version is 1.1. There are different types of releases:
 
 * The default version which needs boost. It builds a binary and a C++ library: "unimodularity-library-1.1.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-1.1.tar.gz
 * The noboost version doesn't need boost but only builds the binary: "unimodularity-library-noboost-1.1.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-noboost-1.1.tar.gz
-* There is a "Polymake":http://forum.polymake.org/ extension: "unimodularity-library-Polymake-1.1.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-Polymake-1.1.tar.gz
+* There is a "Polymake":http://forum.polymake.org/ extension: "unimodularity-library-Polymake-1.1b.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-Polymake-1.1b.tar.gz
 
 The file format for the matrices looks as in the following example of a 3 x 6 matrix.
 <pre style="line-height: 1em;">3 6
