@@ -1,10 +1,10 @@
 This project is about an implementation of an algorithm that tests a matrix property called total unimodularity, which means that each subdeterminant is either -1, +1 or zero. It also tests for related properties like (strong) unimodularity and (strong) k-modularity which is related to the Dantzig property. For more about the theory of testing, take a look at "the page about the implemented algorithm":http://www.math.uni-magdeburg.de/~walter/TUtest/.
 
-The current version is 1.1. There are different types of releases:
+The current version is 1.2. There are different types of releases:
 
-* The default version which needs boost. It builds a binary and a C++ library: "unimodularity-library-1.1.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-1.1.tar.gz
-* The noboost version doesn't need boost but only builds the binary: "unimodularity-library-noboost-1.1.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-noboost-1.1.tar.gz
-* There is a "Polymake":http://forum.polymake.org/ extension: "unimodularity-library-Polymake-1.1c.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-Polymake-1.1c.tar.gz
+* The default version which needs boost. It builds a binary and a C++ library: "unimodularity-library-1.2.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-1.2.tar.gz
+* The noboost version doesn't need boost but only builds the binary: "unimodularity-library-noboost-1.2.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-noboost-1.2.tar.gz
+* There is a "Polymake":http://forum.polymake.org/ extension: "unimodularity-library-Polymake-1.2.tar.gz":https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-Polymake-1.2.tar.gz
 
 The file format for the matrices looks as in the following example of a 3 x 6 matrix.
 <pre style="line-height: 1em;">3 6
