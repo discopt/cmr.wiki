@@ -10,7 +10,7 @@ import_extension ("/unpacked/directory/");
 
 The implemented methods are in application common:
 
-* is_totally_unimodular (A second version of it returns violator indices)
+* is_totally_unimodular: returns a pair (answer, certificate).
 * is_k_modular
 * is_strongly_k_modular
 * is_unimodular
