@@ -1,6 +1,6 @@
 There is also a [Polymake](http://forum.polymake.org/)  extension for the unimodularity test.
 
-Current version is 1.1b: [unimodularity-library-Polymake-1.1b.tar.gz](https://github.com/downloads/xammy/unimodularity-test/unimodularity-library-Polymake-1.1b.tar.gz).
+Current version is 1.2c: [unimodularity-library-Polymake-1.2c.tar.gz](http://www.math.uni-magdeburg.de/institute/imo/ag_kaibel/software/TUtest/unimodularity-library-Polymake-1.2c.tar.gz).
 
 ## Usage
 
